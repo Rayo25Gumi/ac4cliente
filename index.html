@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tareas - Drag & Drop</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📋 Gestor de Tareas</h1>
+        
+        <div class="add-task-section">
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Escribe una nueva tarea..." />
+                <button id="addBtn">+ Añadir Tarea</button>
+            </div>
+        </div>
+
+        <div class="lists-container">
+            <div class="list-wrapper">
+                <div class="list-header">
+                    <svg class="list-icon" viewBox="0 0 24 24" fill="none" stroke="#667eea" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <h2>Por Hacer</h2>
+                    <span class="task-count" id="todoCount">0</span>
+                </div>
+                <div id="todoList" class="task-list" data-list="todo">
+                    <div class="empty-state">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 11l3 3L22 4"></path>
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                        </svg>
+                        <p>No hay tareas pendientes</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="list-wrapper">
+                <div class="list-header">
+                    <svg class="list-icon" viewBox="0 0 24 24" fill="none" stroke="#2ecc71" stroke-width="2">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                    <h2>Completadas</h2>
+                    <span class="task-count" id="completedCount">0</span>
+                </div>
+                <div id="completedList" class="task-list completed-list" data-list="completed">
+                    <div class="empty-state">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                        <p>No hay tareas completadas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="./script.js"></script>
+</html>
